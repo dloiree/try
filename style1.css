@@ -38,6 +38,11 @@ body {
     z-index: 10;
 }
 
+.brand {
+    display: flex;
+    align-items: center; /* biar logo dan judul sejajar vertikal */
+}
+
 .logo {
     width: 45px;
     height: auto;
@@ -320,3 +325,4 @@ body {
         font-size: 16px;
     }
 }
+
